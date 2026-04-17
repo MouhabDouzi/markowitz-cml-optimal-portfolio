@@ -108,10 +108,12 @@ markowitz-cml-optimal/
     ├── 05_performance_comparison.png
     └── 06_summary.png
 ```
-
 Author
+
 Mouhab Douzi
 B.Sc. Computer Science · MEDTECH – South Mediterranean University (SMU), Tunis
 Interests: Artificial Intelligence · Data Science · FinTech · Quantitative Finance · Applied Mathematics
+
+---
 
 *⭐ If this notebook was useful, please star the repository and share on LinkedIn.*
