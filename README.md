@@ -109,12 +109,9 @@ markowitz-cml-optimal/
     └── 06_summary.png
 ```
 
-## Author
-
-**Mouheb**  
-B.Sc. Informatique · MEDTECH – South Mediterranean University (SMU), Tunis  
-CFA Level 1 Candidate · AI & FinTech Researcher
-
----
+Author
+Mouhab Douzi
+B.Sc. Computer Science · MEDTECH – South Mediterranean University (SMU), Tunis
+Interests: Artificial Intelligence · Data Science · FinTech · Quantitative Finance · Applied Mathematics
 
 *⭐ If this notebook was useful, please star the repository and share on LinkedIn.*
